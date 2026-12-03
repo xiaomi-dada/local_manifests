@@ -10,9 +10,9 @@
   <project path="vendor/xiaomi/sm8750-common" name="vendor_xiaomi_sm8750-common" remote="xiaomi-dada" />
 
   <!--
-      Kernel, built from source: CLO KERNEL.PLATFORM.4.0.r1-18500 with
-      LineageOS and Xiaomi changes, the LA.VENDOR.15.4.0.r1-21700 techpacks and
-      device trees.
+      Kernel, built from source: CLO KERNEL.PLATFORM.4.0.r1-18600 on Linux
+      6.6.163 (android15-6.6-lts), with LineageOS and Xiaomi changes, the
+      LA.VENDOR.15.4.0.r1-21700 techpacks and device trees.
   -->
   <project path="kernel/xiaomi/sm8750"             name="android_kernel_xiaomi_sm8750"             remote="xiaomi-dada" />
   <project path="kernel/xiaomi/sm8750-devicetrees" name="android_kernel_xiaomi_sm8750-devicetrees" remote="xiaomi-dada" />
