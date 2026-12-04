@@ -42,8 +42,9 @@ m bacon
 | `kernel/xiaomi/sm8750{,-devicetrees,-modules}` | `xiaomi-dada` | kernel, device trees and techpack modules, built from source (latest CLO for SM8750 plus LineageOS and Xiaomi changes) |
 | `hardware/xiaomi` | `xiaomi-dada` fork | ultrasonic fingerprint HAL modules, MiSys camera file service, SPI IR HAL, PowerShare HAL |
 | `hardware/qcom-caf/sm8750/display/{core,hal,intf}` | `xiaomi-dada` forks | display attributes by hardware config index, light sensor frame notifier, panel size in tenths of a millimetre |
-| `frameworks/av` | `xiaomi-dada` fork | vendor stream sizes for the Xiaomi camera |
+| `frameworks/av` | `xiaomi-dada` fork | vendor stream sizes for the Xiaomi camera, VoIP call audio kept when other sounds play during a call |
 | `frameworks/native` | `xiaomi-dada` fork | protected camera layers next to secure camera planes |
+| `packages/apps/Settings` | `xiaomi-dada` fork | Bluetooth profile toggles kept when Google's Fast Pair layout hides them |
 | `external/crosvm`, `external/rust/rutabaga_gfx`, `packages/modules/Virtualization`, `vendor/qcom/opensource/crosvm-gunyah` | `xiaomi-dada` forks | trusted VM launcher (qcrosvm) |
 
 `hardware/xiaomi` and `crosvm-gunyah` are not in the upstream manifest, so they

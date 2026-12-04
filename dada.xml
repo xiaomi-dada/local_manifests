@@ -54,6 +54,14 @@
   <project path="frameworks/native" name="android_frameworks_native" remote="xiaomi-dada" groups="pdk,sysui-studio" />
 
   <!--
+      packages/apps/Settings: keep the Bluetooth profile toggles (phone calls,
+      media audio, HD audio) that Google's Fast Pair device settings layout
+      hides.
+  -->
+  <remove-project path="packages/apps/Settings" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="xiaomi-dada" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
+
+  <!--
       Trusted VM: Qualcomm's qcrosvm launcher and the crosvm, rutabaga_gfx and
       Virtualization crates it builds against, made available to the platform.
   -->
