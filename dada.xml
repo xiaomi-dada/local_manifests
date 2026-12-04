@@ -74,6 +74,13 @@
   <project path="vendor/qcom/opensource/crosvm-gunyah" name="android_vendor_qcom_opensource_crosvm-gunyah" remote="xiaomi-dada" />
 
   <!--
+      vendor/st/opensource/keymaster builds the Thales StrongBox KeyMint and
+      Weaver HALs from source for other devices. dada ships Xiaomi's prebuilt
+      ones under the same module names, which Soong refuses to mix.
+  -->
+  <remove-project path="vendor/st/opensource/keymaster" />
+
+  <!--
       GApps for the WITH_GMS=true build (Android 17 branch). The apps are
       stored with Git LFS, so git-lfs must be installed before syncing.
   -->
